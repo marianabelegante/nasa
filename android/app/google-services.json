@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "67410995351",
+    "project_id": "nasa-54a61",
+    "storage_bucket": "nasa-54a61.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:67410995351:android:473c3c982b988f5d9c21d2",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHgLQQ22Di4O4x9o4VzdKXU9z-J2JgCeE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
